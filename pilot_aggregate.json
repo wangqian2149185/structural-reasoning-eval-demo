@@ -1,0 +1,69 @@
+{
+  "task_count": 1,
+  "model_count": 11,
+  "attempts_per_model": 3,
+  "scored_attempts": 33,
+  "outcomes": {
+    "passed": 6,
+    "recurring_error": 22,
+    "other_incorrect": 2,
+    "no_gradable_answer": 3
+  },
+  "models": [
+    {
+      "model": "Opus 5",
+      "passed": 3,
+      "attempts": 3
+    },
+    {
+      "model": "GPT-5.5",
+      "passed": 1,
+      "attempts": 3
+    },
+    {
+      "model": "Grok 4.5",
+      "passed": 1,
+      "attempts": 3
+    },
+    {
+      "model": "Opus 4.8",
+      "passed": 1,
+      "attempts": 3
+    },
+    {
+      "model": "Gemini 3.5 Flash Lite",
+      "passed": 0,
+      "attempts": 3
+    },
+    {
+      "model": "Gemini 3.7 Flash",
+      "passed": 0,
+      "attempts": 3
+    },
+    {
+      "model": "GPT-5.6 Luna",
+      "passed": 0,
+      "attempts": 3
+    },
+    {
+      "model": "GPT-5.6 Sol",
+      "passed": 0,
+      "attempts": 3
+    },
+    {
+      "model": "GPT-5.6 Terra",
+      "passed": 0,
+      "attempts": 3
+    },
+    {
+      "model": "Grok 4.6",
+      "passed": 0,
+      "attempts": 3
+    },
+    {
+      "model": "Sonnet 5",
+      "passed": 0,
+      "attempts": 3
+    }
+  ]
+}

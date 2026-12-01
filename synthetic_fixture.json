@@ -1,0 +1,16 @@
+{
+  "task": "A fictional warehouse cart travels from (1, 2) to (4, 6) on a flat grid. The grid unit is meters. Return the straight-line displacement as distance_m and the unit name as unit.",
+  "grading": {
+    "distance_m": {"expected": 5, "abs_tol": 0.01},
+    "unit": {"expected": "meter"}
+  },
+  "attempts": [
+    {"model": "example-a", "status": "ok", "answer": {"distance_m": 5, "unit": "meter"}},
+    {"model": "example-a", "status": "ok", "answer": {"distance_m": 7, "unit": "meter"}},
+    {"model": "example-a", "status": "ok", "answer": null},
+    {"model": "example-a", "status": "infra_error", "answer": null},
+    {"model": "example-b", "status": "ok", "answer": {"distance_m": 5.01, "unit": "meter"}},
+    {"model": "example-b", "status": "ok", "answer": {"distance_m": 5, "unit": "centimeter"}},
+    {"model": "example-b", "status": "ok", "answer": {"distance_m": 5, "unit": "meter"}}
+  ]
+}
